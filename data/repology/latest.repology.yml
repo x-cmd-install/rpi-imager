@@ -1,3 +1,36 @@
+- repo: npackd_stable
+  srcname: raspberry-pi-imager
+  binname: raspberry-pi-imager
+  visiblename: Raspberry Pi imager
+  version: 1.7.4
+  origversion: null
+  status: legacy
+  licenses:
+    - cURL license
+  categories:
+    - Tools
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: rpi-imager
+  binname: rpi-imager
+  visiblename: rpi-imager
+  version: 2.0.12
+  origversion: 2.0.12-1
+  status: newest
+  summary: Raspberry Pi Imaging Utility
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: rpi-imager
+  binname: rpi-imager
+  visiblename: rpi-imager
+  version: 2.0.12
+  origversion: 2.0.12-1
+  status: newest
+  summary: Raspberry Pi Imaging Utility
+  licenses:
+    - Apache-2.0
 - repo: alpine_edge
   subrepo: testing
   srcname: rpi-imager
@@ -109,38 +142,6 @@
   origversion: null
   status: newest
   summary: Raspberry Pi Imaging Utility
-- repo: fedora_39
-  subrepo: updates
-  srcname: rpi-imager
-  binnames:
-    - rpi-imager
-    - rpi-imager-debuginfo
-    - rpi-imager-debugsource
-  visiblename: rpi-imager
-  version: 1.8.5
-  origversion: 1.8.5-1.fc39
-  status: outdated
-  summary: Graphical user-interface to write disk images and format SD cards
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: rpi-imager
-  binnames:
-    - rpi-imager
-    - rpi-imager-debuginfo
-    - rpi-imager-debugsource
-  visiblename: rpi-imager
-  version: 1.7.5
-  origversion: 1.7.5-2.fc39
-  status: legacy
-  summary: Graphical user-interface to write disk images and format SD cards
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: rpi-imager
@@ -272,28 +273,6 @@
   categories:
     - sysutil
 - repo: manjaro_stable
-  subrepo: extra
-  srcname: rpi-imager
-  binname: rpi-imager
-  visiblename: rpi-imager
-  version: 2.0.12
-  origversion: 2.0.12-1
-  status: newest
-  summary: Raspberry Pi Imaging Utility
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: rpi-imager
-  binname: rpi-imager
-  visiblename: rpi-imager
-  version: 2.0.12
-  origversion: 2.0.12-1
-  status: newest
-  summary: Raspberry Pi Imaging Utility
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
   subrepo: extra
   srcname: rpi-imager
   binname: rpi-imager
@@ -478,17 +457,6 @@
   srcname: raspberry-pi-imager
   binname: raspberry-pi-imager
   visiblename: Raspberry Pi imager
-  version: 1.7.4
-  origversion: null
-  status: legacy
-  licenses:
-    - cURL license
-  categories:
-    - Tools
-- repo: npackd_stable
-  srcname: raspberry-pi-imager
-  binname: raspberry-pi-imager
-  visiblename: Raspberry Pi imager
   version: 1.7.4.1
   origversion: null
   status: legacy
@@ -661,17 +629,6 @@
   summary: The home of Raspberry Pi Imager, a user-friendly tool for creating bootable media for Raspberry Pi devices
   maintainers:
     - jimedrand@disroot.org
-- repo: parabola
-  subrepo: extra
-  srcname: rpi-imager
-  binname: rpi-imager
-  visiblename: rpi-imager
-  version: 2.0.12
-  origversion: 2.0.12-1
-  status: newest
-  summary: Raspberry Pi Imaging Utility
-  licenses:
-    - Apache-2.0
 - repo: scoop
   subrepo: extras
   binname: raspberry-pi-imager
