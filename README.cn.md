@@ -42,28 +42,28 @@ x install rpi-imager
 
 ## 发布
 
-- **最新版本**: `v2.1.0-rc2` (2026-10-08)
+- **最新版本**: `v2.1.0-rc3` (2026-10-08)
 - **最近提交**: 2026-11-25
 - **Release 含资产**: 27 个
 
 ## 流行度
 
-- **Star**: 2,690 · **Fork**: 473 · **开放 issue**: 1,252 · **贡献者**: 94
+- **Star**: 2,691 · **Fork**: 475 · **开放 issue**: 1,252 · **贡献者**: 94
 
 ## 累计统计
 
-- **发布数**: 43 · **已合并 PR**: 400 · **开放 PR**: 13 · **已关闭 issue**: 1149 · **开放 issue**: 103 · **提交数**: 2146
+- **发布数**: 44 · **已合并 PR**: 400 · **开放 PR**: 13 · **已关闭 issue**: 1149 · **开放 issue**: 103 · **提交数**: 2146
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 2 | 3 | 3 | 1 | 9 | 1 |
-| last60d | 2026-10-03 | 3 | 20 | 3 | 5 | 14 | 33 |
-| 90d | 2026-09-03 | 3 | 35 | 6 | 10 | 20 | 186 |
-| last180d | 2026-06-05 | 7 | 60 | 9 | 56 | 28 | 303 |
-| 360d | 2025-12-07 | 16 | 129 | 11 | 206 | 60 | 639 |
-| last720d | 2024-12-12 | 24 | 239 | 12 | 421 | 83 | 1432 |
+| 30d | 2026-11-04 | 3 | 2 | 3 | 1 | 8 | 1 |
+| last60d | 2026-10-05 | 4 | 18 | 3 | 5 | 14 | 33 |
+| 90d | 2026-09-05 | 4 | 34 | 6 | 10 | 20 | 186 |
+| last180d | 2026-06-07 | 8 | 60 | 9 | 56 | 28 | 303 |
+| 360d | 2025-12-09 | 17 | 128 | 11 | 203 | 59 | 639 |
+| last720d | 2024-12-14 | 25 | 239 | 12 | 421 | 83 | 1432 |
 
 ## Release 资产
 
@@ -97,21 +97,6 @@ x install rpi-imager
 | [rpi-imager_2.0.12.orig.tar.xz](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager_2.0.12.orig.tar.xz) | 5.4 MiB | `other` |
 | [SHA256SUMS](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/SHA256SUMS) | 2.4 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/rpi-imager) 上共有 **62** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**40** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Ubuntu 26.04 LTS | `1.8.5+noembed` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.8.5+noembed` | ⚠️ outdated |
-| Arch | `2.0.12` | ✅ latest |
-| Fedora rawhide | `2.0.6` | ⚠️ outdated |
-| Nix unstable | `2.0.12` | ✅ latest |
-| Void | `1.8.5` | ⚠️ outdated |
-| Alpine edge | `2.0.11.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.0.6` | ⚠️ outdated |
-
 ## 改进这些数据
 
 rpi-imager 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `rpi-imager` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -121,4 +106,4 @@ rpi-imager 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261202.yml` · 2026-12-02T21:40:26Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T03:04:23Z._
