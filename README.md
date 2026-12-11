@@ -14,15 +14,15 @@ x install rpi-imager
 
 ## Code insight
 
-Total: **241,578** lines of code across **557** files in the top 5 languages.
+Total: **269,635** lines of code across **673** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 90,992 | 24,380 | 18,676 | 225 |
+| Cpp | 106,823 | 25,734 | 20,851 | 286 |
 | TypeScript | 86,593 | 0 | 1,176 | 27 |
-| Qml | 28,303 | 7,333 | 5,712 | 124 |
-| CHeader | 8,315 | 5,748 | 2,387 | 137 |
-| Sh | 6,228 | 1,556 | 1,088 | 44 |
+| Qml | 29,979 | 7,465 | 5,987 | 132 |
+| CHeader | 10,715 | 7,095 | 3,100 | 192 |
+| CMake | 7,494 | 2,130 | 1,071 | 36 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.1.0-rc3` (2026-10-08)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-12-11
 - **Assets in release**: 27
 
 ## Popularity
 
-- **Stars**: 2,695 · **Forks**: 479 · **Open issues**: 1,254 · **Contributors**: 94
+- **Stars**: 2,695 · **Forks**: 480 · **Open issues**: 1,256 · **Contributors**: 94
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 400 · **Open PRs**: 14 · **Closed issues**: 1151 · **Open issues**: 103 · **Commits**: 2146
+- **Releases**: 44 · **Merged PRs**: 401 · **Open PRs**: 13 · **Closed issues**: 1153 · **Open issues**: 103 · **Commits**: 2271
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 3 | 2 | 3 | 3 | 6 | 1 |
-| last60d | 2026-10-11 | 3 | 11 | 4 | 6 | 14 | 14 |
-| 90d | 2026-09-11 | 4 | 33 | 7 | 11 | 20 | 139 |
-| last180d | 2026-06-13 | 8 | 60 | 10 | 56 | 28 | 300 |
-| 360d | 2025-12-15 | 16 | 126 | 11 | 190 | 59 | 610 |
-| last720d | 2024-12-20 | 25 | 239 | 13 | 422 | 83 | 1432 |
+| 30d | 2026-11-11 | 3 | 3 | 2 | 5 | 5 | 79 |
+| last60d | 2026-10-12 | 3 | 12 | 3 | 7 | 14 | 138 |
+| 90d | 2026-09-12 | 4 | 34 | 6 | 13 | 20 | 263 |
+| last180d | 2026-06-14 | 8 | 61 | 9 | 58 | 28 | 424 |
+| 360d | 2025-12-16 | 16 | 126 | 10 | 191 | 59 | 734 |
+| last720d | 2024-12-21 | 25 | 240 | 12 | 423 | 83 | 1557 |
 
 ## Release assets
 
@@ -106,4 +106,4 @@ Install metadata for rpi-imager lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:38:41Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:13:22Z._
