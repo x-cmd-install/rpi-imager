@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 3 | 3 | 2 | 5 | 4 | 79 |
-| last60d | 2026-10-13 | 3 | 11 | 3 | 6 | 14 | 138 |
-| 90d | 2026-09-13 | 4 | 34 | 6 | 13 | 20 | 263 |
-| last180d | 2026-06-15 | 8 | 61 | 9 | 56 | 28 | 424 |
-| 360d | 2025-12-17 | 16 | 126 | 10 | 189 | 59 | 734 |
-| last720d | 2024-12-22 | 25 | 240 | 12 | 423 | 83 | 1557 |
+| 30d | 2026-11-13 | 3 | 3 | 2 | 5 | 3 | 60 |
+| last60d | 2026-10-14 | 3 | 11 | 3 | 6 | 14 | 135 |
+| 90d | 2026-09-14 | 4 | 31 | 6 | 13 | 20 | 210 |
+| last180d | 2026-06-16 | 8 | 61 | 9 | 54 | 28 | 413 |
+| 360d | 2025-12-18 | 16 | 124 | 10 | 189 | 59 | 691 |
+| last720d | 2024-12-23 | 25 | 240 | 12 | 423 | 83 | 1557 |
 
 ## Release assets
 
@@ -106,4 +106,4 @@ Install metadata for rpi-imager lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:48:13Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:29:38Z._
