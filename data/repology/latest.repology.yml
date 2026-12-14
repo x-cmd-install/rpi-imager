@@ -2,35 +2,13 @@
   srcname: raspberry-pi-imager
   binname: raspberry-pi-imager
   visiblename: Raspberry Pi imager
-  version: 1.7.4
+  version: 1.7.2
   origversion: null
   status: legacy
   licenses:
     - cURL license
   categories:
     - Tools
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: rpi-imager
-  binname: rpi-imager
-  visiblename: rpi-imager
-  version: 2.0.12
-  origversion: 2.0.12-1
-  status: newest
-  summary: Raspberry Pi Imaging Utility
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: rpi-imager
-  binname: rpi-imager
-  visiblename: rpi-imager
-  version: 2.0.12
-  origversion: 2.0.12-1
-  status: newest
-  summary: Raspberry Pi Imaging Utility
-  licenses:
-    - Apache-2.0
 - repo: alpine_edge
   subrepo: testing
   srcname: rpi-imager
@@ -283,6 +261,28 @@
   summary: Raspberry Pi Imaging Utility
   licenses:
     - Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: rpi-imager
+  binname: rpi-imager
+  visiblename: rpi-imager
+  version: 2.0.12
+  origversion: 2.0.12-1
+  status: newest
+  summary: Raspberry Pi Imaging Utility
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: rpi-imager
+  binname: rpi-imager
+  visiblename: rpi-imager
+  version: 2.0.12
+  origversion: 2.0.12-1
+  status: newest
+  summary: Raspberry Pi Imaging Utility
+  licenses:
+    - Apache-2.0
 - repo: msys2_clang64
   srcname: mingw-w64-rpi-imager
   binname: mingw-w64-clang-x86_64-rpi-imager
@@ -386,6 +386,18 @@
     - agustin@mista.me
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: rpi-imager
+  visiblename: rpi-imager
+  version: 2.0.12
+  origversion: null
+  status: newest
+  summary: Raspberry Pi Imaging Utility
+  maintainers:
+    - anthony@roussel.dev
+    - agustin@mista.me
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: rpi-imager
   visiblename: rpi-imager
@@ -446,7 +458,7 @@
   srcname: raspberry-pi-imager
   binname: raspberry-pi-imager
   visiblename: Raspberry Pi imager
-  version: 1.7.2
+  version: 1.7.4
   origversion: null
   status: legacy
   licenses:
