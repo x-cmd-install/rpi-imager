@@ -42,60 +42,93 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.1.0-rc3` (2026-10-08)
+- **Latest**: `v2.1.0` (2026-12-14)
 - **Last commit**: 2026-12-11
-- **Assets in release**: 27
+- **Assets in release**: 45
 
 ## Popularity
 
-- **Stars**: 2,697 · **Forks**: 480 · **Open issues**: 1,256 · **Contributors**: 94
+- **Stars**: 2,698 · **Forks**: 479 · **Open issues**: 1,257 · **Contributors**: 94
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 401 · **Open PRs**: 13 · **Closed issues**: 1153 · **Open issues**: 103 · **Commits**: 2271
+- **Releases**: 45 · **Merged PRs**: 401 · **Open PRs**: 13 · **Closed issues**: 1153 · **Open issues**: 104 · **Commits**: 2271
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 3 | 3 | 2 | 5 | 3 | 60 |
-| last60d | 2026-10-14 | 3 | 11 | 3 | 6 | 14 | 135 |
-| 90d | 2026-09-14 | 4 | 31 | 6 | 13 | 20 | 210 |
-| last180d | 2026-06-16 | 8 | 61 | 9 | 54 | 28 | 413 |
-| 360d | 2025-12-18 | 16 | 124 | 10 | 189 | 59 | 691 |
-| last720d | 2024-12-23 | 25 | 240 | 12 | 423 | 83 | 1557 |
+| 30d | 2026-11-14 | 4 | 3 | 2 | 4 | 4 | 60 |
+| last60d | 2026-10-15 | 4 | 11 | 3 | 6 | 14 | 135 |
+| 90d | 2026-09-15 | 5 | 31 | 6 | 13 | 21 | 210 |
+| last180d | 2026-06-17 | 9 | 61 | 9 | 54 | 29 | 413 |
+| 360d | 2025-12-19 | 17 | 123 | 10 | 186 | 60 | 691 |
+| last720d | 2024-12-24 | 26 | 240 | 12 | 423 | 84 | 1557 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [imager-v2.0.12.exe](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/imager-v2.0.12.exe) | 21.3 MiB | `other` |
-| [Raspberry_Pi_Imager-v2.0.12-cli-aarch64.AppImage](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/Raspberry_Pi_Imager-v2.0.12-cli-aarch64.AppImage) | 9.8 MiB | `other` |
-| [Raspberry_Pi_Imager-v2.0.12-cli-armhf.AppImage](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/Raspberry_Pi_Imager-v2.0.12-cli-armhf.AppImage) | 9.3 MiB | `other` |
-| [Raspberry_Pi_Imager-v2.0.12-cli-x86_64.AppImage](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/Raspberry_Pi_Imager-v2.0.12-cli-x86_64.AppImage) | 10.0 MiB | `other` |
-| [Raspberry_Pi_Imager-v2.0.12-desktop-aarch64.AppImage](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/Raspberry_Pi_Imager-v2.0.12-desktop-aarch64.AppImage) | 33.7 MiB | `other` |
-| [Raspberry_Pi_Imager-v2.0.12-desktop-armhf.AppImage](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/Raspberry_Pi_Imager-v2.0.12-desktop-armhf.AppImage) | 31.8 MiB | `other` |
-| [Raspberry_Pi_Imager-v2.0.12-desktop-x86_64.AppImage](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/Raspberry_Pi_Imager-v2.0.12-desktop-x86_64.AppImage) | 33.5 MiB | `other` |
-| [rpi-imager-cli_2.0.12-1_amd64.deb](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager-cli_2.0.12-1_amd64.deb) | 9.4 MiB | `runtime/deb/amd64` |
-| [rpi-imager-cli_2.0.12-1_arm64.deb](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager-cli_2.0.12-1_arm64.deb) | 9.2 MiB | `runtime/deb/arm64` |
-| [rpi-imager-cli_2.0.12-1_armhf.deb](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager-cli_2.0.12-1_armhf.deb) | 8.8 MiB | `runtime/deb/armhf` |
-| [rpi-imager-embedded_2.0.12-1_arm64.deb](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager-embedded_2.0.12-1_arm64.deb) | 15.9 MiB | `runtime/deb/arm64` |
-| [rpi-imager-v2.0.12.dmg](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager-v2.0.12.dmg) | 34.9 MiB | `other` |
-| [rpi-imager_2.0.12-1.debian.tar.xz](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager_2.0.12-1.debian.tar.xz) | 44.1 KiB | `other` |
-| [rpi-imager_2.0.12-1.dsc](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager_2.0.12-1.dsc) | 1.1 KiB | `other` |
-| [rpi-imager_2.0.12-1_amd64.buildinfo](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager_2.0.12-1_amd64.buildinfo) | 6.6 KiB | `other` |
-| [rpi-imager_2.0.12-1_amd64.changes](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager_2.0.12-1_amd64.changes) | 8.5 KiB | `other` |
-| [rpi-imager_2.0.12-1_amd64.deb](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager_2.0.12-1_amd64.deb) | 32.7 MiB | `runtime/deb/amd64` |
-| [rpi-imager_2.0.12-1_arm64.buildinfo](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager_2.0.12-1_arm64.buildinfo) | 6.6 KiB | `other` |
-| [rpi-imager_2.0.12-1_arm64.changes](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager_2.0.12-1_arm64.changes) | 8.5 KiB | `other` |
-| [rpi-imager_2.0.12-1_arm64.deb](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager_2.0.12-1_arm64.deb) | 32.8 MiB | `runtime/deb/arm64` |
-| [rpi-imager_2.0.12-1_armhf.buildinfo](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager_2.0.12-1_armhf.buildinfo) | 6.6 KiB | `other` |
-| [rpi-imager_2.0.12-1_armhf.changes](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager_2.0.12-1_armhf.changes) | 8.5 KiB | `other` |
-| [rpi-imager_2.0.12-1_armhf.deb](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager_2.0.12-1_armhf.deb) | 31.0 MiB | `runtime/deb/armhf` |
-| [rpi-imager_2.0.12-1_source.buildinfo](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager_2.0.12-1_source.buildinfo) | 9.0 KiB | `other` |
-| [rpi-imager_2.0.12-1_source.changes](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager_2.0.12-1_source.changes) | 8.6 KiB | `other` |
-| [rpi-imager_2.0.12.orig.tar.xz](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager_2.0.12.orig.tar.xz) | 5.4 MiB | `other` |
-| [SHA256SUMS](https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/SHA256SUMS) | 2.4 KiB | `other` |
+| [imager-cli_2.1.0_amd64.AppImage](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager-cli_2.1.0_amd64.AppImage) | 11.4 MiB | `other` |
+| [imager-cli_2.1.0_amd64.AppImage.cdx.json](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager-cli_2.1.0_amd64.AppImage.cdx.json) | 66.7 KiB | `other` |
+| [imager-cli_2.1.0_amd64.AppImage.spdx.json](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager-cli_2.1.0_amd64.AppImage.spdx.json) | 78.4 KiB | `other` |
+| [imager-cli_2.1.0_arm64.AppImage](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager-cli_2.1.0_arm64.AppImage) | 11.2 MiB | `other` |
+| [imager-cli_2.1.0_arm64.AppImage.cdx.json](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager-cli_2.1.0_arm64.AppImage.cdx.json) | 66.7 KiB | `other` |
+| [imager-cli_2.1.0_arm64.AppImage.spdx.json](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager-cli_2.1.0_arm64.AppImage.spdx.json) | 78.4 KiB | `other` |
+| [imager-cli_2.1.0_armhf.AppImage](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager-cli_2.1.0_armhf.AppImage) | 10.5 MiB | `other` |
+| [imager-cli_2.1.0_armhf.AppImage.cdx.json](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager-cli_2.1.0_armhf.AppImage.cdx.json) | 66.8 KiB | `other` |
+| [imager-cli_2.1.0_armhf.AppImage.spdx.json](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager-cli_2.1.0_armhf.AppImage.spdx.json) | 78.5 KiB | `other` |
+| [imager_2.1.0.dmg](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0.dmg) | 25.3 MiB | `other` |
+| [imager_2.1.0.dmg.cdx.json](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0.dmg.cdx.json) | 206.2 KiB | `other` |
+| [imager_2.1.0.dmg.spdx.json](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0.dmg.spdx.json) | 252.5 KiB | `other` |
+| [imager_2.1.0.exe](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0.exe) | 22.3 MiB | `other` |
+| [imager_2.1.0.exe.cdx.json](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0.exe.cdx.json) | 212.2 KiB | `other` |
+| [imager_2.1.0.exe.spdx.json](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0.exe.spdx.json) | 263.8 KiB | `other` |
+| [imager_2.1.0_amd64.AppImage](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0_amd64.AppImage) | 30.6 MiB | `other` |
+| [imager_2.1.0_amd64.AppImage.cdx.json](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0_amd64.AppImage.cdx.json) | 382.3 KiB | `other` |
+| [imager_2.1.0_amd64.AppImage.spdx.json](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0_amd64.AppImage.spdx.json) | 477.3 KiB | `other` |
+| [imager_2.1.0_arm64.AppImage](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0_arm64.AppImage) | 30.7 MiB | `other` |
+| [imager_2.1.0_arm64.AppImage.cdx.json](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0_arm64.AppImage.cdx.json) | 382.3 KiB | `other` |
+| [imager_2.1.0_arm64.AppImage.spdx.json](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0_arm64.AppImage.spdx.json) | 477.4 KiB | `other` |
+| [imager_2.1.0_armhf.AppImage](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0_armhf.AppImage) | 29.0 MiB | `other` |
+| [imager_2.1.0_armhf.AppImage.cdx.json](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0_armhf.AppImage.cdx.json) | 382.4 KiB | `other` |
+| [imager_2.1.0_armhf.AppImage.spdx.json](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0_armhf.AppImage.spdx.json) | 477.5 KiB | `other` |
+| [rpi-imager-cli_2.1.0-1_amd64.deb](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager-cli_2.1.0-1_amd64.deb) | 10.8 MiB | `runtime/deb/amd64` |
+| [rpi-imager-cli_2.1.0-1_arm64.deb](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager-cli_2.1.0-1_arm64.deb) | 10.5 MiB | `runtime/deb/arm64` |
+| [rpi-imager-cli_2.1.0-1_armhf.deb](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager-cli_2.1.0-1_armhf.deb) | 10.0 MiB | `runtime/deb/armhf` |
+| [rpi-imager-embedded_2.1.0-1_arm64.deb](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager-embedded_2.1.0-1_arm64.deb) | 16.6 MiB | `runtime/deb/arm64` |
+| [rpi-imager-embedded_2.1.0-1_arm64.deb.cdx.json](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager-embedded_2.1.0-1_arm64.deb.cdx.json) | 357.7 KiB | `other` |
+| [rpi-imager-embedded_2.1.0-1_arm64.deb.spdx.json](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager-embedded_2.1.0-1_arm64.deb.spdx.json) | 449.9 KiB | `other` |
+| [rpi-imager_2.1.0-1.debian.tar.xz](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1.debian.tar.xz) | 50.4 KiB | `other` |
+| [rpi-imager_2.1.0-1.dsc](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1.dsc) | 1.1 KiB | `other` |
+| [rpi-imager_2.1.0-1_amd64.buildinfo](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_amd64.buildinfo) | 7.4 KiB | `other` |
+| [rpi-imager_2.1.0-1_amd64.changes](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_amd64.changes) | 5.8 KiB | `other` |
+| [rpi-imager_2.1.0-1_amd64.deb](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_amd64.deb) | 29.9 MiB | `runtime/deb/amd64` |
+| [rpi-imager_2.1.0-1_arm64.buildinfo](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_arm64.buildinfo) | 7.4 KiB | `other` |
+| [rpi-imager_2.1.0-1_arm64.changes](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_arm64.changes) | 5.8 KiB | `other` |
+| [rpi-imager_2.1.0-1_arm64.deb](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_arm64.deb) | 29.9 MiB | `runtime/deb/arm64` |
+| [rpi-imager_2.1.0-1_armhf.buildinfo](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_armhf.buildinfo) | 7.4 KiB | `other` |
+| [rpi-imager_2.1.0-1_armhf.changes](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_armhf.changes) | 5.8 KiB | `other` |
+| [rpi-imager_2.1.0-1_armhf.deb](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_armhf.deb) | 28.3 MiB | `runtime/deb/armhf` |
+| [rpi-imager_2.1.0-1_source.buildinfo](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_source.buildinfo) | 9.0 KiB | `other` |
+| [rpi-imager_2.1.0-1_source.changes](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_source.changes) | 5.8 KiB | `other` |
+| [rpi-imager_2.1.0.orig.tar.xz](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0.orig.tar.xz) | 5.6 MiB | `other` |
+| [SHA256SUMS](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/SHA256SUMS) | 3.8 KiB | `other` |
+
+## Distribution status
+
+Reported by **63** distros on [repology.org](https://repology.org/project/rpi-imager). **11** are ✅ on the latest upstream release, **40** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Ubuntu 26.04 LTS | `1.8.5+noembed` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.8.5+noembed` | ⚠️ outdated |
+| Arch | `2.0.12` | ✅ latest |
+| Fedora rawhide | `2.0.6` | ⚠️ outdated |
+| Nix unstable | `2.0.12` | ✅ latest |
+| Void | `1.8.5` | ⚠️ outdated |
+| Alpine edge | `2.0.11.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.0.6` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -106,4 +139,4 @@ Install metadata for rpi-imager lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:29:38Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:05:11Z._
