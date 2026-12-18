@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 11938296,
       "digest": "sha256:c7433d8bddbe91fa0a87dd22a89a1fda8bc70cbc63735eaa87239a78d9acbad2",
-      "download_count": 177,
+      "download_count": 227,
       "created_at": "2026-12-14T13:21:35Z",
       "updated_at": "2026-12-14T13:21:36Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager-cli_2.1.0_amd64.AppImage"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 68254,
       "digest": "sha256:14aa3dc602ec113c876a82677c425cff412fb920f3432a7bd06b14341578a391",
-      "download_count": 35,
+      "download_count": 48,
       "created_at": "2026-12-14T13:21:36Z",
       "updated_at": "2026-12-14T13:21:36Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager-cli_2.1.0_amd64.AppImage.cdx.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 80309,
       "digest": "sha256:4f737c25a818cc1244cb27d5f2f2c798196c4c44f5a78679dfce526ffb8c99c3",
-      "download_count": 32,
+      "download_count": 45,
       "created_at": "2026-12-14T13:21:36Z",
       "updated_at": "2026-12-14T13:21:37Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager-cli_2.1.0_amd64.AppImage.spdx.json"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 11721224,
       "digest": "sha256:1eaddc3e340dfdca145df2005035be552bb6f72bf9bd44dd73d93ddd2b116337",
-      "download_count": 58,
+      "download_count": 83,
       "created_at": "2026-12-14T13:21:37Z",
       "updated_at": "2026-12-14T13:21:38Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager-cli_2.1.0_arm64.AppImage"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 68259,
       "digest": "sha256:9ba63117b64266184c2f42ea94afb602d78c5c9d1379c9b617dd5208fedebb96",
-      "download_count": 33,
+      "download_count": 46,
       "created_at": "2026-12-14T13:21:38Z",
       "updated_at": "2026-12-14T13:21:38Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager-cli_2.1.0_arm64.AppImage.cdx.json"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 80316,
       "digest": "sha256:85130c732a5537562a00128d1ed8dbec3259bd8f41151f2f014961b2663a418e",
-      "download_count": 35,
+      "download_count": 47,
       "created_at": "2026-12-14T13:21:38Z",
       "updated_at": "2026-12-14T13:21:38Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager-cli_2.1.0_arm64.AppImage.spdx.json"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 11058564,
       "digest": "sha256:3ae96369e0fd20e1fe085e1f29a6a9222b2438799d1306eca595fe7e5371350a",
-      "download_count": 72,
+      "download_count": 84,
       "created_at": "2026-12-14T13:21:38Z",
       "updated_at": "2026-12-14T13:21:39Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager-cli_2.1.0_armhf.AppImage"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 68358,
       "digest": "sha256:2968a9fe9b509e8664ad7491968a8f025a9ee9b85d888da79723ea2b4ab859da",
-      "download_count": 31,
+      "download_count": 40,
       "created_at": "2026-12-14T13:21:39Z",
       "updated_at": "2026-12-14T13:21:40Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager-cli_2.1.0_armhf.AppImage.cdx.json"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 80411,
       "digest": "sha256:29e705a583b5af94f1311757feffb836329e36372eef567912f37a87698bd10d",
-      "download_count": 32,
+      "download_count": 41,
       "created_at": "2026-12-14T13:21:40Z",
       "updated_at": "2026-12-14T13:21:40Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager-cli_2.1.0_armhf.AppImage.spdx.json"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 26551298,
       "digest": "sha256:3632c03a55bf31a3d061ce344a70f4bdd5a86104e01605fae4ec2e6a8001a8b8",
-      "download_count": 1057,
+      "download_count": 8474,
       "created_at": "2026-12-11T14:53:25Z",
       "updated_at": "2026-12-11T14:53:28Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0.dmg"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 211145,
       "digest": "sha256:417fd3372bc30160ed83a1988929044df2cf2e85a9c84a84a1a2675062b8c191",
-      "download_count": 23,
+      "download_count": 27,
       "created_at": "2026-12-11T14:53:25Z",
       "updated_at": "2026-12-11T14:53:26Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0.dmg.cdx.json"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 258569,
       "digest": "sha256:7ebf31b0cc4a50063c52c9ade7d615de37d2f0c995bcd142abd23913c0c3d504",
-      "download_count": 22,
+      "download_count": 26,
       "created_at": "2026-12-11T14:53:25Z",
       "updated_at": "2026-12-11T14:53:26Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0.dmg.spdx.json"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 23361456,
       "digest": "sha256:4833209595c89ef260ab20b2d5d61a5d06db97c6da20b1bded893318f80bdf95",
-      "download_count": 1512,
+      "download_count": 1963,
       "created_at": "2026-12-14T14:00:08Z",
       "updated_at": "2026-12-14T14:00:09Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0.exe"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 217284,
       "digest": "sha256:5a8dd3ce5eed23926c2736794de54aa485a820c24e576ea729d0e5e8fcf347f5",
-      "download_count": 28,
+      "download_count": 34,
       "created_at": "2026-12-14T14:00:09Z",
       "updated_at": "2026-12-14T14:00:10Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0.exe.cdx.json"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 270104,
       "digest": "sha256:2452083bdc1902d7dc19fa53d279c6a5e09fc3602cbba9c854a850d4a28387a4",
-      "download_count": 26,
+      "download_count": 30,
       "created_at": "2026-12-14T14:00:07Z",
       "updated_at": "2026-12-14T14:00:08Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0.exe.spdx.json"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 32123384,
       "digest": "sha256:92d3abad09947ac7f65020c984725166ac609a44074be26bc5fff88b8a3e6234",
-      "download_count": 460,
+      "download_count": 579,
       "created_at": "2026-12-14T13:21:25Z",
       "updated_at": "2026-12-14T13:21:29Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0_amd64.AppImage"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 391433,
       "digest": "sha256:b23755ef50c0529764c71032191bea75d7dc6fad96085a8d1c171139328c1580",
-      "download_count": 26,
+      "download_count": 30,
       "created_at": "2026-12-14T13:21:29Z",
       "updated_at": "2026-12-14T13:21:29Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0_amd64.AppImage.cdx.json"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 488806,
       "digest": "sha256:78ad59fdebbfba2d52c339773eacb3cfa951903d18318a43090f670e79ce623b",
-      "download_count": 23,
+      "download_count": 28,
       "created_at": "2026-12-14T13:21:29Z",
       "updated_at": "2026-12-14T13:21:30Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0_amd64.AppImage.spdx.json"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 32233992,
       "digest": "sha256:8556e8d9b2f1699752c36d6e97fa1f66ad171aacdc80583befc867ad99c299e3",
-      "download_count": 92,
+      "download_count": 115,
       "created_at": "2026-12-14T13:21:30Z",
       "updated_at": "2026-12-14T13:21:31Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0_arm64.AppImage"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 391438,
       "digest": "sha256:b08c9a8cdfc8ee3d8e98601f5a0023c6ca9bfa9e6243f72997a6e26674a32667",
-      "download_count": 23,
+      "download_count": 27,
       "created_at": "2026-12-14T13:21:31Z",
       "updated_at": "2026-12-14T13:21:32Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0_arm64.AppImage.cdx.json"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 488813,
       "digest": "sha256:33991073a326b52f1fc76a9bdec6a52d6b6cd3266b90dc2e85d4f5fd360ea8ff",
-      "download_count": 22,
+      "download_count": 26,
       "created_at": "2026-12-14T13:21:32Z",
       "updated_at": "2026-12-14T13:21:32Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0_arm64.AppImage.spdx.json"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 30375300,
       "digest": "sha256:ca73e67dbf00a9ac59da76792662437e6dd7e4a011e291a16b1141fa820c4f1b",
-      "download_count": 33,
+      "download_count": 38,
       "created_at": "2026-12-14T13:21:32Z",
       "updated_at": "2026-12-14T13:21:34Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0_armhf.AppImage"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 391610,
       "digest": "sha256:35ae0e17c0d9649f013e3e73929c7354a52b2162cb88f3c8ac53384024e22be1",
-      "download_count": 23,
+      "download_count": 27,
       "created_at": "2026-12-14T13:21:34Z",
       "updated_at": "2026-12-14T13:21:35Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0_armhf.AppImage.cdx.json"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 488984,
       "digest": "sha256:a66ba6bc561ae02ce167b89fe662afe45ad71cb30c0c052d242c9f9fd1925dbf",
-      "download_count": 22,
+      "download_count": 27,
       "created_at": "2026-12-14T13:21:35Z",
       "updated_at": "2026-12-14T13:21:35Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0_armhf.AppImage.spdx.json"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 11288056,
       "digest": "sha256:0dd924a44ace0724156ba9e93c36e35c539033d4328a14c4eefda75df53c550b",
-      "download_count": 142,
+      "download_count": 176,
       "created_at": "2026-12-14T13:21:50Z",
       "updated_at": "2026-12-14T13:21:50Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager-cli_2.1.0-1_amd64.deb"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 11048876,
       "digest": "sha256:a1b925799ba8fba011325edaab80da360a00faca5d2f904d4277ead3d8a63d4a",
-      "download_count": 45,
+      "download_count": 56,
       "created_at": "2026-12-14T13:21:50Z",
       "updated_at": "2026-12-14T13:21:51Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager-cli_2.1.0-1_arm64.deb"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 10519996,
       "digest": "sha256:d3d38731a14f37ecc0c153c8495204db26f4ce00b8d5016510010d1b1f0a7b36",
-      "download_count": 41,
+      "download_count": 47,
       "created_at": "2026-12-14T13:21:51Z",
       "updated_at": "2026-12-14T13:21:52Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager-cli_2.1.0-1_armhf.deb"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 17390252,
       "digest": "sha256:640df10af3f697597816b372f502859bf0f8bf29bfa40e10ba8710f19c548c7c",
-      "download_count": 33,
+      "download_count": 40,
       "created_at": "2026-12-14T13:21:52Z",
       "updated_at": "2026-12-14T13:21:53Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager-embedded_2.1.0-1_arm64.deb"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 366323,
       "digest": "sha256:9de4e89fdb4d361ac6d3a69d1f44dfbebcb1160d3ad658cf267d5a8eb98cd757",
-      "download_count": 23,
+      "download_count": 28,
       "created_at": "2026-12-14T13:21:53Z",
       "updated_at": "2026-12-14T13:21:54Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager-embedded_2.1.0-1_arm64.deb.cdx.json"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 460729,
       "digest": "sha256:0e5d4cfc5841fe11cf04c1eb38f8d4d5a1327c0b54ad31926fe3344d65427eaa",
-      "download_count": 23,
+      "download_count": 27,
       "created_at": "2026-12-14T13:21:54Z",
       "updated_at": "2026-12-14T13:21:54Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager-embedded_2.1.0-1_arm64.deb.spdx.json"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 51592,
       "digest": "sha256:ad1caa7a1ebc1714f9ec59a70221f6a69fdc26cf80c88344ac2a8e0ba01c2ab4",
-      "download_count": 30,
+      "download_count": 35,
       "created_at": "2026-12-14T13:21:48Z",
       "updated_at": "2026-12-14T13:21:48Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1.debian.tar.xz"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 1141,
       "digest": "sha256:9e44df17616c8d4f755cea55b394d3896285db16d8c2ddf0150d7d591d6dd843",
-      "download_count": 24,
+      "download_count": 28,
       "created_at": "2026-12-14T13:21:48Z",
       "updated_at": "2026-12-14T13:21:49Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1.dsc"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 7559,
       "digest": "sha256:ae3c19288e4b64e49ffba7beb94feb8a1d4713ac3de5490eca95e2206007897d",
-      "download_count": 24,
+      "download_count": 29,
       "created_at": "2026-12-14T13:21:40Z",
       "updated_at": "2026-12-14T13:21:40Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_amd64.buildinfo"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 5915,
       "digest": "sha256:f0f77a35fe5551de1d737b7fa5e5da70995bfdd56357658a4239646e73019c8b",
-      "download_count": 24,
+      "download_count": 28,
       "created_at": "2026-12-14T13:21:40Z",
       "updated_at": "2026-12-14T13:21:41Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_amd64.changes"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 31369068,
       "digest": "sha256:b5e43b25f5e1bb5ebb7c81efd853d5e823f4a5fac3d2259c2f8ca873b3258976",
-      "download_count": 239,
+      "download_count": 288,
       "created_at": "2026-12-14T13:21:41Z",
       "updated_at": "2026-12-14T13:21:42Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_amd64.deb"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 7581,
       "digest": "sha256:c6b66bd96889b7ab686178d1c32be77259281dd60c661d12f987293b06960c4d",
-      "download_count": 26,
+      "download_count": 32,
       "created_at": "2026-12-14T13:21:42Z",
       "updated_at": "2026-12-14T13:21:43Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_arm64.buildinfo"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 5915,
       "digest": "sha256:d7ba0e405dc2ceb15c4f345eee04b64759afbd4f4e06c6bc394e87ce06326312",
-      "download_count": 25,
+      "download_count": 30,
       "created_at": "2026-12-14T13:21:43Z",
       "updated_at": "2026-12-14T13:21:43Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_arm64.changes"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 31370488,
       "digest": "sha256:077c549509f681d54ea86853de26b3b1bfd8ec1c409ce7efa12b5c5358049021",
-      "download_count": 106,
+      "download_count": 129,
       "created_at": "2026-12-14T13:21:43Z",
       "updated_at": "2026-12-14T13:21:45Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_arm64.deb"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 7579,
       "digest": "sha256:ccb79c0b64e3fed3c5496b9edbb521eec217f0f733d03419b61d2d53c36c0642",
-      "download_count": 23,
+      "download_count": 29,
       "created_at": "2026-12-14T13:21:45Z",
       "updated_at": "2026-12-14T13:21:45Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_armhf.buildinfo"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 5915,
       "digest": "sha256:3158dbeb20217b8287edb74178117eea7c400d5ef089cedc093f03b71970492c",
-      "download_count": 24,
+      "download_count": 29,
       "created_at": "2026-12-14T13:21:45Z",
       "updated_at": "2026-12-14T13:21:46Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_armhf.changes"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 29717156,
       "digest": "sha256:939f7d6776451b2ee2da76db2c4e2c67724ca5cc0192f3307772870292697d97",
-      "download_count": 44,
+      "download_count": 50,
       "created_at": "2026-12-14T13:21:46Z",
       "updated_at": "2026-12-14T13:21:47Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_armhf.deb"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 9247,
       "digest": "sha256:e6a1f4114b7df0ab0fe6430724e09328e66dbf96f100c918980bd198f2e8c4c9",
-      "download_count": 23,
+      "download_count": 28,
       "created_at": "2026-12-14T13:21:47Z",
       "updated_at": "2026-12-14T13:21:48Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_source.buildinfo"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 5986,
       "digest": "sha256:225c171ed0c957c290e7887fe42e5e3fbb4565a9354c293626d990042ba60287",
-      "download_count": 23,
+      "download_count": 28,
       "created_at": "2026-12-14T13:21:48Z",
       "updated_at": "2026-12-14T13:21:48Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0-1_source.changes"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 5891896,
       "digest": "sha256:9f0602f2df160b1bfc0e1d3a9c9d4c7d955655c66a4c67ea89d7eab5ef0010fd",
-      "download_count": 30,
+      "download_count": 37,
       "created_at": "2026-12-14T13:21:49Z",
       "updated_at": "2026-12-14T13:21:50Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0.orig.tar.xz"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 3840,
       "digest": "sha256:db9f970b3f62fe8b6c798f3ed6ab7078633931f75a5cf4f4c2856c95d527aaaa",
-      "download_count": 96,
+      "download_count": 129,
       "created_at": "2026-12-14T13:21:54Z",
       "updated_at": "2026-12-14T13:21:55Z",
       "browser_download_url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/SHA256SUMS"
