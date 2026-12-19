@@ -1,78 +1,40 @@
-- repo: npackd_stable
-  srcname: raspberry-pi-imager
-  binname: raspberry-pi-imager
-  visiblename: Raspberry Pi imager
-  version: 1.7.4.1
-  origversion: null
-  status: legacy
-  licenses:
-    - cURL license
-  categories:
-    - Tools
-- repo: npackd_stable
-  srcname: raspberry-pi-imager
-  binname: raspberry-pi-imager
-  visiblename: Raspberry Pi imager
-  version: 1.7.5
-  origversion: null
-  status: legacy
-  licenses:
-    - cURL license
-  categories:
-    - Tools
-- repo: npackd_stable
-  srcname: raspberry-pi-imager
-  binname: raspberry-pi-imager
-  visiblename: Raspberry Pi imager
-  version: 1.8.1
-  origversion: null
-  status: legacy
-  licenses:
-    - cURL license
-  categories:
-    - Tools
-- repo: npackd_stable
-  srcname: raspberry-pi-imager
-  binname: raspberry-pi-imager
-  visiblename: Raspberry Pi imager
-  version: 1.8.4
-  origversion: null
-  status: legacy
-  licenses:
-    - cURL license
-  categories:
-    - Tools
-- repo: npackd_stable
-  srcname: raspberry-pi-imager
-  binname: raspberry-pi-imager
-  visiblename: Raspberry Pi imager
-  version: 1.8.5
-  origversion: null
-  status: legacy
-  licenses:
-    - cURL license
-  categories:
-    - Tools
-- repo: npackd_stable
-  srcname: raspberry-pi-imager
-  binname: raspberry-pi-imager
-  visiblename: Raspberry Pi imager
-  version: "1.9"
+- repo: nix_stable_25_11
+  srcname: rpi-imager
+  visiblename: rpi-imager
+  version: 1.9.6
   origversion: null
   status: outdated
-  licenses:
-    - cURL license
-  categories:
-    - Tools
-- repo: scoop
-  subrepo: extras
-  binname: raspberry-pi-imager
-  visiblename: raspberry-pi-imager
-  version: 2.0.12
-  origversion: null
-  status: outdated
+  summary: Raspberry Pi Imaging Utility
+  maintainers:
+    - nixpkgs@ymarkus.dev
+    - anthony@roussel.dev
   licenses:
     - Apache-2.0
+- repo: npackd_stable
+  srcname: raspberry-pi-imager
+  binname: raspberry-pi-imager
+  visiblename: Raspberry Pi imager
+  version: 1.7.4
+  origversion: null
+  status: legacy
+  licenses:
+    - cURL license
+  categories:
+    - Tools
+- repo: fedora_44
+  subrepo: release
+  srcname: rpi-imager
+  binnames:
+    - rpi-imager
+  visiblename: rpi-imager
+  version: 2.0.6
+  origversion: 2.0.6-1.fc44
+  status: outdated
+  summary: Graphical user-interface to write disk images and format SD cards
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
 - repo: alpine_edge
   subrepo: testing
   srcname: rpi-imager
@@ -242,20 +204,6 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: fedora_44
-  subrepo: release
-  srcname: rpi-imager
-  binnames:
-    - rpi-imager
-  visiblename: rpi-imager
-  version: 2.0.6
-  origversion: 2.0.6-1.fc44
-  status: outdated
-  summary: Graphical user-interface to write disk images and format SD cards
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
 - repo: fedora_45
   subrepo: release
   srcname: rpi-imager
@@ -295,9 +243,9 @@
 - repo: homebrew_casks
   srcname: raspberry-pi-imager
   visiblename: Raspberry Pi Imager
-  version: 2.0.12
+  version: 2.1.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Imaging utility to install operating systems to a microSD card
 - repo: macports
   srcname: sysutils/rpi-imager
@@ -367,16 +315,6 @@
   summary: Raspberry Pi Imaging Utility (mingw-w64)
   licenses:
     - spdx:Apache-2.0
-- repo: slackbuilds
-  srcname: multimedia/rpi-imager
-  visiblename: multimedia/rpi-imager
-  version: 1.8.5
-  origversion: null
-  status: outdated
-  maintainers:
-    - j@lngn.net
-  categories:
-    - multimedia
 - repo: msys2_ucrt64
   srcname: mingw-w64-rpi-imager
   binname: mingw-w64-ucrt-x86_64-rpi-imager
@@ -428,18 +366,6 @@
   srcname: rpi-imager
   visiblename: rpi-imager
   version: 1.9.4
-  origversion: null
-  status: outdated
-  summary: Raspberry Pi Imaging Utility
-  maintainers:
-    - nixpkgs@ymarkus.dev
-    - anthony@roussel.dev
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: rpi-imager
-  visiblename: rpi-imager
-  version: 1.9.6
   origversion: null
   status: outdated
   summary: Raspberry Pi Imaging Utility
@@ -543,9 +469,64 @@
   srcname: raspberry-pi-imager
   binname: raspberry-pi-imager
   visiblename: Raspberry Pi imager
-  version: 1.7.4
+  version: 1.7.4.1
   origversion: null
   status: legacy
+  licenses:
+    - cURL license
+  categories:
+    - Tools
+- repo: npackd_stable
+  srcname: raspberry-pi-imager
+  binname: raspberry-pi-imager
+  visiblename: Raspberry Pi imager
+  version: 1.7.5
+  origversion: null
+  status: legacy
+  licenses:
+    - cURL license
+  categories:
+    - Tools
+- repo: npackd_stable
+  srcname: raspberry-pi-imager
+  binname: raspberry-pi-imager
+  visiblename: Raspberry Pi imager
+  version: 1.8.1
+  origversion: null
+  status: legacy
+  licenses:
+    - cURL license
+  categories:
+    - Tools
+- repo: npackd_stable
+  srcname: raspberry-pi-imager
+  binname: raspberry-pi-imager
+  visiblename: Raspberry Pi imager
+  version: 1.8.4
+  origversion: null
+  status: legacy
+  licenses:
+    - cURL license
+  categories:
+    - Tools
+- repo: npackd_stable
+  srcname: raspberry-pi-imager
+  binname: raspberry-pi-imager
+  visiblename: Raspberry Pi imager
+  version: 1.8.5
+  origversion: null
+  status: legacy
+  licenses:
+    - cURL license
+  categories:
+    - Tools
+- repo: npackd_stable
+  srcname: raspberry-pi-imager
+  binname: raspberry-pi-imager
+  visiblename: Raspberry Pi imager
+  version: "1.9"
+  origversion: null
+  status: outdated
   licenses:
     - cURL license
   categories:
@@ -660,6 +641,25 @@
   summary: The home of Raspberry Pi Imager, a user-friendly tool for creating bootable media for Raspberry Pi devices
   maintainers:
     - jimedrand@disroot.org
+- repo: scoop
+  subrepo: extras
+  binname: raspberry-pi-imager
+  visiblename: raspberry-pi-imager
+  version: 2.1.0
+  origversion: null
+  status: newest
+  licenses:
+    - Apache-2.0
+- repo: slackbuilds
+  srcname: multimedia/rpi-imager
+  visiblename: multimedia/rpi-imager
+  version: 1.8.5
+  origversion: null
+  status: outdated
+  maintainers:
+    - j@lngn.net
+  categories:
+    - multimedia
 - repo: ubuntu_22_04
   subrepo: jammy/universe
   srcname: rpi-imager
