@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,706 · **Forks**: 480 · **Open issues**: 1,261 · **Contributors**: 94
+- **Stars**: 2,712 · **Forks**: 480 · **Open issues**: 1,263 · **Contributors**: 94
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 401 · **Open PRs**: 15 · **Closed issues**: 1155 · **Open issues**: 106 · **Commits**: 2271
+- **Releases**: 45 · **Merged PRs**: 401 · **Open PRs**: 15 · **Closed issues**: 1155 · **Open issues**: 108 · **Commits**: 2271
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 4 | 2 | 4 | 6 | 5 | 60 |
-| last60d | 2026-10-21 | 4 | 8 | 5 | 8 | 13 | 135 |
-| 90d | 2026-09-21 | 5 | 31 | 8 | 14 | 21 | 210 |
-| last180d | 2026-06-23 | 8 | 61 | 11 | 51 | 31 | 413 |
-| 360d | 2025-12-25 | 16 | 115 | 12 | 176 | 62 | 691 |
-| last720d | 2024-12-30 | 26 | 240 | 14 | 425 | 86 | 1557 |
+| 30d | 2026-11-21 | 4 | 2 | 4 | 6 | 7 | 47 |
+| last60d | 2026-10-22 | 4 | 6 | 5 | 8 | 15 | 128 |
+| 90d | 2026-09-22 | 5 | 31 | 8 | 13 | 22 | 179 |
+| last180d | 2026-06-24 | 8 | 61 | 11 | 51 | 33 | 408 |
+| 360d | 2025-12-26 | 16 | 115 | 12 | 175 | 64 | 690 |
+| last720d | 2024-12-31 | 26 | 240 | 14 | 425 | 88 | 1557 |
 
 ## Release assets
 
@@ -115,21 +115,6 @@ Lowest-scoring checks:
 | [rpi-imager_2.1.0.orig.tar.xz](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0.orig.tar.xz) | 5.6 MiB | `other` |
 | [SHA256SUMS](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/SHA256SUMS) | 3.8 KiB | `other` |
 
-## Distribution status
-
-Reported by **63** distros on [repology.org](https://repology.org/project/rpi-imager). **3** are ✅ on the latest upstream release, **48** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Ubuntu 26.04 LTS | `1.8.5+noembed` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.8.5+noembed` | ⚠️ outdated |
-| Arch | `2.0.12` | ⚠️ outdated |
-| Fedora rawhide | `2.0.6` | ⚠️ outdated |
-| Nix unstable | `2.0.12` | ⚠️ outdated |
-| Void | `1.8.5` | ⚠️ outdated |
-| Alpine edge | `2.0.11.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.0.6` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for rpi-imager lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `rpi-imager` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -139,4 +124,4 @@ Install metadata for rpi-imager lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:00:07Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:39:51Z._
