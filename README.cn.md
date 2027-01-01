@@ -48,7 +48,7 @@ x install rpi-imager
 
 ## 流行度
 
-- **Star**: 2,724 · **Fork**: 481 · **开放 issue**: 1,265 · **贡献者**: 94
+- **Star**: 2,725 · **Fork**: 481 · **开放 issue**: 1,265 · **贡献者**: 94
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install rpi-imager
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 0 | 5 | 4 | 8 | 31 |
-| last60d | 2026-11-01 | 4 | 4 | 7 | 7 | 14 | 127 |
-| 90d | 2026-10-02 | 5 | 21 | 7 | 11 | 20 | 163 |
-| last180d | 2026-07-04 | 8 | 60 | 12 | 47 | 34 | 403 |
-| 360d | 2026-01-05 | 16 | 114 | 14 | 165 | 62 | 690 |
-| last720d | 2025-01-10 | 26 | 237 | 16 | 421 | 88 | 1553 |
+| 30d | 2026-12-02 | 2 | 0 | 5 | 3 | 8 | 31 |
+| last60d | 2026-11-02 | 4 | 4 | 7 | 7 | 14 | 127 |
+| 90d | 2026-10-03 | 5 | 21 | 7 | 11 | 20 | 163 |
+| last180d | 2026-07-05 | 8 | 60 | 12 | 47 | 34 | 403 |
+| 360d | 2026-01-06 | 16 | 114 | 14 | 165 | 62 | 690 |
+| last720d | 2025-01-11 | 26 | 237 | 16 | 421 | 88 | 1552 |
 
 ## Release 资产
 
@@ -115,21 +115,6 @@ x install rpi-imager
 | [rpi-imager_2.1.0.orig.tar.xz](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/rpi-imager_2.1.0.orig.tar.xz) | 5.6 MiB | `other` |
 | [SHA256SUMS](https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/SHA256SUMS) | 3.8 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/rpi-imager) 上共有 **65** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**48** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Ubuntu 26.04 LTS | `1.8.5+noembed` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.8.5+noembed` | ⚠️ outdated |
-| Arch | `2.0.12` | ⚠️ outdated |
-| Fedora rawhide | `2.0.6` | ⚠️ outdated |
-| Nix unstable | `2.0.12` | ⚠️ outdated |
-| Void | `1.8.5` | ⚠️ outdated |
-| Alpine edge | `2.0.11.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.0.6` | ⚠️ outdated |
-
 ## 改进这些数据
 
 rpi-imager 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `rpi-imager` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -139,4 +124,4 @@ rpi-imager 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:20:28Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:53:46Z._
