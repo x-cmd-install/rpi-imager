@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,725 · **Forks**: 481 · **Open issues**: 1,265 · **Contributors**: 94
+- **Stars**: 2,727 · **Forks**: 483 · **Open issues**: 1,265 · **Contributors**: 94
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 0 | 5 | 3 | 8 | 31 |
-| last60d | 2026-11-02 | 4 | 4 | 7 | 7 | 14 | 127 |
-| 90d | 2026-10-03 | 5 | 21 | 7 | 11 | 20 | 163 |
-| last180d | 2026-07-05 | 8 | 60 | 12 | 47 | 34 | 403 |
-| 360d | 2026-01-06 | 16 | 114 | 14 | 165 | 62 | 690 |
-| last720d | 2025-01-11 | 26 | 237 | 16 | 421 | 88 | 1552 |
+| 30d | 2026-12-03 | 2 | 0 | 5 | 3 | 8 | 31 |
+| last60d | 2026-11-03 | 4 | 4 | 7 | 7 | 14 | 127 |
+| 90d | 2026-10-04 | 5 | 21 | 7 | 11 | 20 | 163 |
+| last180d | 2026-07-06 | 8 | 60 | 12 | 46 | 33 | 403 |
+| 360d | 2026-01-07 | 16 | 114 | 14 | 163 | 62 | 690 |
+| last720d | 2025-01-12 | 26 | 237 | 16 | 420 | 88 | 1552 |
 
 ## Release assets
 
@@ -124,4 +124,4 @@ Install metadata for rpi-imager lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:53:45Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:12:50Z._
